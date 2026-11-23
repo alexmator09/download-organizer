@@ -51,3 +51,20 @@ Type `y` to move the files, or anything else to cancel.
 - It never overwrites a file that already exists in the destination (`mv -n`).
 - It ignores folders and files with unknown extensions.
 - It only looks at the files directly inside Downloads, not inside subfolders.
+
+## Add more file types
+ 
+Each type appears twice in the script: once in the simulation (`ls`) and once when moving (`mv`). If you add an extension, for example `*.bmp`, add it in **both** places.
+
+## Requirements
+ 
+- Linux (or any system with Bash)
+- Nothing else. It only uses standard commands: `cd`, `ls`, `mkdir` and `mv`.
+
+## Contributing
+ 
+Contributions are welcome. Please keep the code simple and easy to read.
+
+## License
+ 
+This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.
