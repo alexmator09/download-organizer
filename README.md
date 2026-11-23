@@ -18,3 +18,36 @@ The script looks at the files in your Download folder and moves them like this:
 | Installers | deb, rpm, appimage, run | `~/Downloads/Installers` |
  
 Files with other extensions are left where they are.
+
+## How to use it
+ 
+1. Download the script:
+```bash
+git clone https://github.com/alexmator09/download-organizer.git
+cd download-organizer
+```
+ 
+2. Make it executable:
+```bash
+chmod +x x.sh
+```
+ 
+3. Run it:
+```bash
+./x.sh
+```
+ 
+The script first prints a **simulation** that lists the files it would move. Nothing is moved yet. Then it asks:
+ 
+```
+Do you want to move the files now? (y/n)
+```
+ 
+Type `y` to move the files, or anything else to cancel.
+ 
+## Safety
+ 
+- It shows a simulation before moving anything.
+- It never overwrites a file that already exists in the destination (`mv -n`).
+- It ignores folders and files with unknown extensions.
+- It only looks at the files directly inside Downloads, not inside subfolders.
