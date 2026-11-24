@@ -17,22 +17,22 @@ cd ~/Downloads || exit
 # ---- DRY-RUN ----
 echo "--- DRY-RUN (nothing is moved yet) ---"
 
-echo "--> Pictures:"
+echo "Pictures:"
 ls *.jpg *.jpeg *.png *.gif *.webp *.svg 2>/dev/null
 
-echo "--> Documents:"
+echo "Documents:"
 ls *.pdf *.doc *.docx *.odt *.txt *.xls *.xlsx *.csv *.ppt *.pptx 2>/dev/null
 
-echo "--> Videos:"
+echo "Videos:"
 ls *.mp4 *.mkv *.avi *.mov *.webm 2>/dev/null
 
-echo "--> Music:"
+echo "Music:"
 ls *.mp3 *.wav *.flac *.ogg *.m4a 2>/dev/null
 
-echo "--> Zips:"
+echo "Zips:"
 ls *.zip *.tar *.gz *.7z *.rar 2>/dev/null
 
-echo "--> Installers:"
+echo "Installers:"
 ls *.deb *.rpm *.appimage *.run 2>/dev/null
 
 echo ""
@@ -48,7 +48,7 @@ if [ "$answer" = "y" ]; then
     mv -n *.mp4 *.mkv *.avi *.mov *.webm "$videos" 2>/dev/null
     mv -n *.mp3 *.wav *.flac *.ogg *.m4a "$music" 2>/dev/null
     mv -n *.zip *.tar *.gz *.7z *.rar "$zips" 2>/dev/null
-    mv -n *.deb *.rpm *.appimage *.run *.exe "$installers" 2>/dev/null
+    mv -n *.deb *.rpm *.appimage *.run "$installers" 2>/dev/null
 
     echo "Done!"
 else
