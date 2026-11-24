@@ -1,6 +1,6 @@
 # Download Organizer
  
-A simple Bash script that sorts your Downloads folder into the right folders by file type. It shows a simulation first, and it only moves your files after you confirm.
+A simple Bash script that sorts your Downloads folder into the right folders by file type. It shows a dry-run first, and it only moves your files after you confirm.
  
 Made to be easy to read: it only uses basic commands, so it is a good script to learn from.
  
@@ -37,7 +37,7 @@ chmod +x x.sh
 ./x.sh
 ```
  
-The script first prints a **simulation** that lists the files it would move. Nothing is moved yet. Then it asks:
+The script first prints a **dry-run** that lists the files it would move. Nothing is moved yet. Then it asks:
  
 ```
 Do you want to move the files now? (y/n)
@@ -47,14 +47,14 @@ Type `y` to move the files, or anything else to cancel.
  
 ## Safety
  
-- It shows a simulation before moving anything.
-- It never overwrites a file that already exists in the destination (`mv -n`).
+- It shows a dry-run before moving anything.
+- It never overwrites a file that already exists in the destination.
 - It ignores folders and files with unknown extensions.
 - It only looks at the files directly inside Downloads, not inside subfolders.
 
 ## Add more file types
  
-Each type appears twice in the script: once in the simulation (`ls`) and once when moving (`mv`). If you add an extension, for example `*.bmp`, add it in **both** places.
+Each type appears twice in the script: once in the dry-run (`ls`) and once when moving (`mv`). If you add an extension, for example `*.bmp`, add it in **both** places.
 
 ## Requirements
  
@@ -64,6 +64,10 @@ Each type appears twice in the script: once in the simulation (`ls`) and once wh
 ## Contributing
  
 Contributions are welcome. Please keep the code simple and easy to read.
+
+## Credits
+
+I wrote this script as a learning project, with help from Claude to design the code and write the first version.
 
 ## License
  
