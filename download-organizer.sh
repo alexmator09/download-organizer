@@ -15,7 +15,7 @@ installers=~/Downloads/Installers
 cd ~/Downloads || exit
 
 # ---- DRY-RUN ----
-echo "--- DRY-RUN (nothing is moved yet) ---"
+echo "--- DRY-RUN ---"
 
 echo "Pictures:"
 ls *.jpg *.jpeg *.png *.gif *.webp *.svg 2>/dev/null
