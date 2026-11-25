@@ -71,4 +71,4 @@ I wrote this script as a learning project, with help from Claude to design the c
 
 ## License
  
-This project is licensed under the GNU General Public License v3.0. See the [LICENSE](LICENSE) file for details.
+This project is licensed under the MPL 2 Mozilla Public License 2.0. See the [LICENSE](LICENSE) file for details.
