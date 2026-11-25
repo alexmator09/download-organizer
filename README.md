@@ -15,7 +15,7 @@ The script looks at the files in your Download folder and moves them like this:
 | Videos | mp4, mkv, avi, mov, webm | `~/Videos` |
 | Music | mp3, wav, flac, ogg, m4a | `~/Music` |
 | Zips | zip, tar, gz, 7z, rar | `~/Downloads/Zips` |
-| Installers | deb, rpm, appimage, run | `~/Downloads/Installers` |
+| Installers | deb, rpm, appimage, run, exe | `~/Downloads/Installers` |
  
 Files with other extensions are left where they are.
 
@@ -29,12 +29,12 @@ cd download-organizer
  
 2. Make it executable:
 ```bash
-chmod +x x.sh
+chmod +x download-organizer.sh
 ```
  
 3. Run it:
 ```bash
-./x.sh
+./download-organizer.sh
 ```
  
 The script first prints a **dry-run** that lists the files it would move. Nothing is moved yet. Then it asks:
