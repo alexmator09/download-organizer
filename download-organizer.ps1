@@ -11,7 +11,7 @@ $installers = "$HOME\Downloads\Installers"
 Set-Location $downloads -ErrorAction Stop
 
 # ---- DRY-RUN ----
-Write-Host "--- DRY-RUN (nothing is moved yet) ---"
+Write-Host "--- DRY-RUN ---"
 
 Write-Host "Pictures:"
 (Get-ChildItem *.jpg, *.jpeg, *.png, *.gif, *.webp, *.svg -File).Name
